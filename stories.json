@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1a1a3e1346f15aac",
+    "name": "Dave Dell'Aquila",
+    "email": "dave@dellaquila.com",
+    "date": "2026-11-03T16:06:43-08:00",
+    "paragraphs": [
+      "Here’s a shot of mom looking slightly hippy-ish in our 1966 Opel Kadett."
+    ],
+    "images": [
+      "images/1a1a3e1346f15aac-1.jpeg"
+    ]
+  },
+  {
+    "id": "1a1a3e2dc1ded0d9",
+    "name": "Dave Dell'Aquila",
+    "email": "dave@dellaquila.com",
+    "date": "2026-11-03T16:08:32-08:00",
+    "paragraphs": [
+      "Mom being taken for a drive in the ‘68 MGB-GT with Nan at the controls."
+    ],
+    "images": [
+      "images/1a1a3e2dc1ded0d9-1.jpeg"
+    ]
+  },
+  {
+    "id": "1a1a3e449552b70f",
+    "name": "Dave Dell'Aquila",
+    "email": "dave@dellaquila.com",
+    "date": "2026-11-03T16:10:06-08:00",
+    "paragraphs": [
+      "Mom loved her Italian food!"
+    ],
+    "images": [
+      "images/1a1a3e449552b70f-1.jpeg"
+    ]
+  }
+]
